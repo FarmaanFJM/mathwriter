@@ -27,7 +27,7 @@
   "devDependencies": {
     "@types/katex": "^0.16.8",
     "@vitejs/plugin-vue": "^6.0.4",
-    "electron": "^40.1.0",
+    "electron": "^41.1.0",
     "electron-builder": "^26.7.0",
     "typescript": "^5.4.2",
     "vite": "^5.1.5",
